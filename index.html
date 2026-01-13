@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.datatables.net/2.3.6/js/dataTables.min.js"></script>
+    <script src="/static/serve.js" charset="utf-8"></script>
+    <title>DÜRR INDIA</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.3.6/css/dataTables.dataTables.min.css">
+</head>
+<body>
+    <div class="login-frame">
+        <form>
+            <h2>Login with DÜRR INDIA</h2>
+
+            <div class="field-group">
+                <label for="server" class="sr-only">Server Name</label>
+                <input type="text" id="server" placeholder="Server Name" required>
+            </div>
+
+            <div class="field-group">
+                <label for="database" class="sr-only">Database Name</label>
+                <input type="text" id="database" placeholder="Database Name" required>
+            </div>
+
+            <div class="field-group">
+                <label for="user" class="sr-only">User Name</label>
+                <input type="text" id="user" placeholder="Username" required>
+            </div>
+
+            <div class="field-group">
+                <label for="pass" class="sr-only">Password</label>
+                <input type="password" id="pass" placeholder="Password" required>
+            </div>
+
+            <div class="field-group">
+                <label for="xml" class="sr-only">XML Path</label>
+                <input type="text" id="xml" placeholder="XML File Path" required>
+            </div>
+
+            <button id="connect" type="button" class="connect-btn">Connect</button>
+        </form>
+    </div>
+<div class="table-responsive" >
+    <table id="myTable" class="display" style="width:100%">
+        <thead>
+            <tr>
+                <th>formatted_date</th>
+                <th>Value ID</th>
+                <th>Number</th>
+                <th>Summary</th>
+                <th>Area Key</th>
+                <th>Medium</th>
+                <th>Unit</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+</div>
+</body>
+</html>
